@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-community-civic-hall",
+      "kind": "compile",
+      "source": "source/community-civic-hall.vibe",
+      "out": "dist/community-civic-hall.hmc"
+    }
+  ]
+}

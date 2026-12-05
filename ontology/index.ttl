@@ -1,0 +1,21 @@
+# Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion — DCAT Distribution Manifest
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix design: <urn:qualia:design:community-civic-hall:> .
+@prefix member: <urn:qualia:member:community-civic-hall:> .
+
+design:rev1 a dcat:Dataset ;
+    owl:sameAs <did:q42:design:community_civic_hall> ;
+    dct:title "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion Hypermedia Dataset"@en ;
+    dct:publisher <https://github.com/qualia-poiesis> ;
+    dcat:landingPage <https://github.com/qualia-poiesis/community-civic-hall> ;
+    dcat:distribution member:hmc , member:manifold10d , member:pbr10d , member:materialM64 , member:fieldEmf , member:artefactQ42 , member:indexQ42 .
+
+member:hmc a dcat:Distribution ; dcat:downloadURL <dist/community-civic-hall.hmc> ; dct:format "application/vnd.qualia.hmc" .
+member:manifold10d a dcat:Distribution ; dcat:downloadURL <dist/community-civic-hall.10d> ; dct:format "application/vnd.qualia.10d" .
+member:pbr10d a dcat:Distribution ; dcat:downloadURL <dist/community-civic-hall-pbr.10d> ; dct:format "application/vnd.qualia.10d" .
+member:materialM64 a dcat:Distribution ; dcat:downloadURL <dist/community-civic-hall-material.m64> ; dct:format "application/vnd.qualia.m64" .
+member:fieldEmf a dcat:Distribution ; dcat:downloadURL <dist/community-civic-hall-field.emf> ; dct:format "application/vnd.qualia.emf" .
+member:artefactQ42 a dcat:Distribution ; dcat:downloadURL <dist/artefact.q42> ; dct:format "application/vnd.qualia.q42" .
+member:indexQ42 a dcat:Distribution ; dcat:downloadURL <dist/index.q42> ; dct:format "application/vnd.qualia.q42" .
