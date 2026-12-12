@@ -101,7 +101,7 @@ part:entry-planter-pot-left a made:PlanterPot , made:Component ;
     dct:identifier <did:q42:design:community_civic_hall#part-entry-planter-pot-left> ;
     made:jointKind "fixed" ;
     rdfs:label "Entry Planter Pot Left"@en .
-part:entry-shrub-crown-left a PO:0025034 , made:Component ;
+part:entry-shrub-crown-left a poiesis:PlantingSocketRole , made:Component ;
     dct:identifier <did:q42:design:community_civic_hall#part-entry-shrub-crown-left> ;
     made:jointKind "fixed" ;
     rdfs:label "Entry Shrub Crown Left"@en .
