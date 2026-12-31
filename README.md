@@ -10,7 +10,7 @@
 
 - **Class:** `made:CivicBuilding`
 - **SI Dimensions:** `5.20 m (L) × 4.40 m (W) × 4.55 m (H)` · **Mass:** `14200.0 kg`
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs and the 'Civic Knowledge Cooperative & Collaborative Projects Nexus' pavilion illustration.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs and the 'Civic Knowledge Cooperative & Collaborative Projects Nexus' pavilion illustration.
 
 ## 2. Authored Sub-Assemblies & Multi-Clip Kinetics (`34` parts, `47` morphism calls)
 

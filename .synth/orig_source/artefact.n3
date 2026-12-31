@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:community-civic-hall:port:> .
 
 design:rev1 a made:Artefact , made:CivicBuilding , dcat:Dataset ;
-    owl:sameAs <did:q42:design:community_civic_hall> ;
+    rdfs:seeAlso <did:q42:design:community_civic_hall> ;
     dct:identifier <urn:qualia:design:community-civic-hall:rev1> , <did:q42:design:community_civic_hall> ;
     rdfs:label "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion"@en ;
     dct:title "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;

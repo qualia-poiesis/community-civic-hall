@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 49032,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\community-civic-hall-20261121-013449-2c127c\\community-civic-hall.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/community-civic-hall-20261121-013449-2c127c/community-civic-hall.10d",
     "sha256": "258210a85aca13cb8ca7e0d742c0ccb2bda8cc0d14268d2d595f3f6b4df5a42d"
   },
   "textures": {

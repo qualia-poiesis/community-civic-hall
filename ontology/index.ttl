@@ -4,9 +4,10 @@
 @prefix owl:    <http://www.w3.org/2002/07/owl#> .
 @prefix design: <urn:qualia:design:community-civic-hall:> .
 @prefix member: <urn:qualia:member:community-civic-hall:> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
 
 design:rev1 a dcat:Dataset ;
-    owl:sameAs <did:q42:design:community_civic_hall> ;
+    qualia:hasQualifiedIdentifier <did:q42:design:community_civic_hall> ;
     dct:title "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/qualia-poiesis> ;
     dcat:landingPage <https://github.com/qualia-poiesis/community-civic-hall> ;

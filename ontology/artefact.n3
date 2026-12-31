@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:community-civic-hall:port:> .
 
 design:rev1 a made:Artefact , made:CivicBuilding , dcat:Dataset ;
-    owl:sameAs <did:q42:design:community_civic_hall> ;
+    qualia:hasQualifiedIdentifier <did:q42:design:community_civic_hall> ;
     dct:identifier <urn:qualia:design:community-civic-hall:rev1> , <did:q42:design:community_civic_hall> ;
     rdfs:label "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion"@en ;
     dct:title "Civic Knowledge Cooperative Rammed-Earth & Timber Pavilion — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;
@@ -136,11 +136,12 @@ design:HumanRightsAttributionRule a q42:N3LogicRule ;
     q42:consequent "design:rev1 q42:humanRightsAttributionProtected true" .
 
 @prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
 <https://qualia.poiesis.org/entities/community-civic-hall> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
 <https://qualia.poiesis.org/entities/community-civic-hall> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/community-civic-hall#verandah_terracotta_planter_sockets> ;
-    poiesis:admitsBiosphereTwin <https://ecopunk.org/entity/taxa/callistemon-sieberi> , <https://ecopunk.org/entity/taxa/bursaria-spinosa> .
+    poiesis:admitsBiosphereTwin <https://ns.civics.au/eco-intent/entity/taxa/callistemon-sieberi> , <https://ns.civics.au/eco-intent/entity/taxa/bursaria-spinosa> .
 
 {
     ?enclosure poiesis:hasPlantingSocket ?sock ;
