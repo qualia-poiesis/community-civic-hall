@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 747520,
-    "path": "\\\\?\\C:\\github\\poiesis\\community-civic-hall\\dist\\community-civic-hall.10d",
+    "path": "community-civic-hall/dist/community-civic-hall.10d",
     "sha256": "99c51d721bbdcdbf16930c4e579172722d23130a5581c6a445059c114ed026f9"
   },
   "textures": {
     "asset_key": "outputs/community-civic-hall.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\community-civic-hall\\dist\\community-civic-hall.hmc",
+    "hmc_path": "community-civic-hall/dist/community-civic-hall.hmc",
     "hmc_sha256": "1e628b73f5941e6e4e0880f82bf9e65d36b02ad9377c7777ec8ddd09882fa3d9",
     "requested": 0,
     "resident": 0
